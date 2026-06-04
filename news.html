@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Новости экологических проектов «Природного вестника». Следите за нашими достижениями, акциями и событиями.">
+  <meta name="keywords" content="экологические новости, экология России, природоохранные акции, экологические события, новости экологии">
+  <title>Новости | Природный вестник</title>
+  <link rel="icon" type="image/png" href="./img/favicon (2) 1 (1).svg">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="news.css">
+</head>
+<body>
+<div class="wrapper">
+  <header class="header">
+    <div class="header-container">
+      <a href="index.html" class="logo">
+        <img src="./img/logo1.svg" alt="Природный вестник" class="logo-img">
+        <span class="logo-text"></span>
+      </a>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+          <li class="active"><a href="news.html">Новости</a></li>
+          <li><a href="events.html">События</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#" class="support-link">Записаться</a>
+        <div class="social-icons">
+          <a href="https://max.ru/u/f9LHodD0cOK4LyWooQpozscgpcL0C9tUBWwBxatlnCPRsqH0WyJi1V-WAEI" aria-label="Max" class="phone-link">
+            <img src="./img/max.svg" alt="Max" class="social-icon">
+          </a>
+          <a href="https://vk.com/demichev5" target="_blank" aria-label="ВКонтакте" class="vk-link">
+            <img src="./img/vk.svg" alt="ВКонтакте" class="social-icon">
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="news-main">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Актуальные новости</h2>
+        </div>
+
+        <!-- Новость 1: Чистый берег -->
+        <article class="news-article featured">
+          <div class="article-image">
+            <img src="./img/img8.png" alt="Волонтёры убирают берег" class="article-img-real">
+          </div>
+          <div class="article-content">
+            <div class="article-category">Главная новость</div>
+            <time class="article-date">3 июня 2026</time>
+            <h2>Завершилась масштабная акция «Чистый берег-2026»</h2>
+            <p>За месяц работы волонтёры очистили 47 км береговой линии, собрали более 120 тонн мусора в 10 регионах России. Акция стала самой масштабной в истории организации.</p>
+            <a href="#" class="btn-link" id="openModalBtn1">Читать подробнее →</a>
+          </div>
+        </article>
+
+        <!-- Новость 2: Экоцентр в Твери -->
+        <article class="news-article">
+          <div class="article-image">
+            <img src="./img/img9.png" alt="Экологический центр" class="article-img-real">
+          </div>
+          <div class="article-content">
+            <div class="article-category">Новости</div>
+            <time class="article-date">22 мая 2026</time>
+            <h2>Открылся первый экологический центр организации в Твери</h2>
+            <p>В центре будут проходить бесплатные экоуроки, лекции и мастер-классы по сортировке отходов. Жители Твери уже могут приносить вторсырьё на переработку.</p>
+            <a href="#" class="btn-link" id="openModalBtn2">Читать подробнее →</a>
+          </div>
+        </article>
+
+        <!-- Новость 3: 15 000 саженцев -->
+        <article class="news-article">
+          <div class="article-image">
+            <img src="./img/img10.png" alt="Посадка деревьев" class="article-img-real">
+          </div>
+          <div class="article-content">
+            <div class="article-category">Новости</div>
+            <time class="article-date">15 мая 2026</time>
+            <h2>Высажено 15 000 саженцев в Рязанской области</h2>
+            <p>За две недели восстановлено 8 гектаров леса, пострадавшего от пожаров 2024 года. Это третий этап совместного проекта с местными лесничествами.</p>
+            <a href="#" class="btn-link" id="openModalBtn3">Читать подробнее →</a>
+          </div>
+        </article>
+
+        <!-- Новость 4: Сеть контейнеров -->
+        <article class="news-article">
+          <div class="article-image">
+            <img src="./img/img11.png" alt="Раздельный сбор отходов" class="article-img-real">
+          </div>
+          <div class="article-content">
+            <div class="article-category">Новости</div>
+            <time class="article-date">10 мая 2026</time>
+            <h2>Запущена новая сеть контейнеров для раздельного сбора</h2>
+            <p>50 современных площадок появилось в Московской, Тверской и Рязанской областях. Установка проведена при поддержке региональных операторов.</p>
+            <a href="#" class="btn-link" id="openModalBtn4">Читать подробнее →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Архив новостей -->
+    <section class="news-archive">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Прошлые новости</h2>
+        </div>
+        <div class="archive-list">
+          <div class="archive-item">
+            <time class="archive-date">25 апреля 2026</time>
+            <h3>Открытие нового школьного питомника</h3>
+            <a href="#" class="archive-link" id="openArchiveModal1">→</a>
+          </div>
+          <div class="archive-item">
+            <time class="archive-date">20 апреля 2026</time>
+            <h3>Установлено 50 контейнерных площадок для раздельного сбора отходов</h3>
+            <a href="#" class="archive-link" id="openArchiveModal2">→</a>
+          </div>
+          <div class="archive-item">
+            <time class="archive-date">10 апреля 2026</time>
+            <h3>Проведено 100 экоуроков для школьников и студентов</h3>
+            <a href="#" class="archive-link" id="openArchiveModal3">→</a>
+          </div>
+          <div class="archive-item">
+            <time class="archive-date">5 апреля 2026</time>
+            <h3>Акция «Посади дерево» в Подмосковье</h3>
+            <a href="#" class="archive-link" id="openArchiveModal4">→</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Модальное окно 1: Чистый берег -->
+  <div id="modalOverlay1" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" data-modal="1">&times;</button>
+      <div class="modal-content">
+        <img src="./img/img8.png" alt="Чистый берег" class="modal-image">
+        <div class="modal-text">
+          <h2>Завершилась масштабная акция «Чистый берег-2026»</h2>
+          <p><strong>47 километров береговой линии</strong> очищено волонтёрами в 10 регионах России.</p>
+          <p>Общий объём собранного мусора составил <strong>120 тонн</strong>. В акции приняли участие более 5 000 добровольцев, включая сотрудников организации, местных жителей и представителей бизнеса.</p>
+          <p>Особое внимание уделялось сортировке отходов: пластик, стекло и металл были отправлены на переработку. Акция получила поддержку Министерства природных ресурсов РФ и региональных администраций.</p>
+          <p>«Чистый берег-2026» стал самой масштабной экологической инициативой организации за всю её историю. В планах — ежегодное расширение географии проекта.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно 2: Экоцентр в Твери -->
+  <div id="modalOverlay2" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" data-modal="2">&times;</button>
+      <div class="modal-content">
+        <img src="./img/img9.png" alt="Экологический центр в Твери" class="modal-image">
+        <div class="modal-text">
+          <h2>Открылся первый экологический центр организации в Твери</h2>
+          <p>В Твери начал работу первый экологический центр организации. Пространство создано для просвещения, обучения и практической помощи жителям города в вопросах устойчивого развития.</p>
+          <p>В центре будут проходить <strong>бесплатные экоуроки, лекции и мастер-классы</strong> по сортировке отходов, энергосбережению и осознанному потреблению. Жители Твери уже могут приносить вторсырьё на переработку.</p>
+          <p>Центр оборудован современными контейнерами для раздельного сбора, а также библиотекой экологической литературы. Проект реализован при поддержке администрации города и грантовых программ.</p>
+          <p>Планируется, что на базе центра также будут организовываться субботники и выездные акции в Тверской области.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно 3: 15 000 саженцев -->
+  <div id="modalOverlay3" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" data-modal="3">&times;</button>
+      <div class="modal-content">
+        <img src="./img/img10.png" alt="Посадка саженцев" class="modal-image">
+        <div class="modal-text">
+          <h2>Высажено 15 000 саженцев в Рязанской области</h2>
+          <p>В Рязанской области завершилась масштабная лесовосстановительная акция, в рамках которой высажено <strong>15 000 саженцев</strong> сосны и дуба.</p>
+          <p>За две недели восстановлено <strong>8 гектаров леса</strong>, пострадавшего от пожаров 2024 года. Это третий этап совместного проекта организации с местными лесничествами.</p>
+          <p>В акции приняли участие более 300 волонтёров, включая школьников, студентов и сотрудников предприятий. Саженцы выращены в местных питомниках, что гарантирует высокую приживаемость.</p>
+          <p>Планируется продолжение работ — в 2027 году будет высажено ещё 20 000 деревьев на площади 12 гектаров.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно 4: Сеть контейнеров -->
+  <div id="modalOverlay4" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" data-modal="4">&times;</button>
+      <div class="modal-content">
+        <img src="./img/img11.png" alt="Контейнеры для раздельного сбора" class="modal-image">
+        <div class="modal-text">
+          <h2>Запущена новая сеть контейнеров для раздельного сбора</h2>
+          <p><strong>50 современных площадок</strong> для раздельного сбора отходов появилось в Московской, Тверской и Рязанской областях.</p>
+          <p>Установка проведена при поддержке региональных операторов по обращению с ТКО. Новые контейнеры оснащены навесами и информационными табличками, которые помогают жителям правильно сортировать мусор.</p>
+          <p>Проект позволит дополнительно отправлять на переработку до <strong>300 тонн вторсырья в год</strong>. В планах — расширение сети ещё на 5 регионов России до конца 2027 года.</p>
+          <p>Организация также запустила горячую линию для вопросов по сортировке и проводит выездные экоуроки для жителей.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно для архивной новости 1 (школьный питомник) -->
+  <div id="archiveModalOverlay1" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" data-archive="1">&times;</button>
+      <div class="modal-content">
+        <img src="./img/img12.png" alt="Школьный питомник" class="modal-image">
+        <div class="modal-text">
+          <h2>Открытие нового школьного питомника</h2>
+          <p>В подмосковной школе № 5 открылся первый в регионе школьный питомник, где ученики будут выращивать саженцы для восстановления лесов.</p>
+          <p>Проект реализован при поддержке «Природного вестника» и Министерства экологии Московской области. В питомнике созданы все условия для выращивания сосен, елей и дубов.</p>
+          <p>Ученики смогут не только ухаживать за растениями, но и участвовать в образовательных программах по лесной экологии. Первые 500 саженцев планируется высадить уже осенью 2026 года.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно для архивной новости 2 (контейнерные площадки) -->
+  <div id="archiveModalOverlay2" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" data-archive="2">&times;</button>
+      <div class="modal-content">
+        <img src="./img/img13.png" alt="Контейнерные площадки" class="modal-image">
+        <div class="modal-text">
+          <h2>Установлено 50 контейнерных площадок для раздельного сбора отходов</h2>
+          <p>Организация завершила установку 50 современных площадок для раздельного сбора отходов в Московской, Тверской и Рязанской областях. Каждая площадка оснащена контейнерами для пластика, стекла, бумаги и металла, а также информационными табличками. Проект реализован при поддержке региональных операторов. Теперь жители могут сортировать отходы во дворах.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно для архивной новости 3 (экоуроки) -->
+  <div id="archiveModalOverlay3" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" data-archive="3">&times;</button>
+      <div class="modal-content">
+        <img src="./img/img14.png" alt="Экоуроки" class="modal-image">
+        <div class="modal-text">
+          <h2>Проведено 100 экоуроков для школьников и студентов</h2>
+          <p>В течение весеннего семестра волонтёры организации провели 100 бесплатных экоуроков в школах и колледжах Московской, Тверской и Рязанской областях. Участники узнали о сортировке отходов, энергосбережении и влиянии пластика на экологию. Занятия посетили более 5 000 учащихся. Организация продолжит образовательную программу осенью.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно для архивной новости 4 (акция "Посади дерево") -->
+  <div id="archiveModalOverlay4" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" data-archive="4">&times;</button>
+      <div class="modal-content">
+        <img src="./img/img15.png" alt="Посади дерево" class="modal-image">
+        <div class="modal-text">
+          <h2>Акция «Посади дерево» в Подмосковье</h2>
+          <p>В Подмосковье прошла ежегодная акция «Посади дерево». Более 500 волонтёров высадили 3 000 саженцев дуба и клёна в парке «Лесной».</p>
+          <p>Акция поддержана администрацией города и местными лесничествами. В мероприятии участвовали семьи с детьми, экологические активисты и студенты.</p>
+          <p>Такие акции будут проводиться ежегодно во всех регионах присутствия организации.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html"><img src="./img/logo2.svg" alt="Природный вестник" class="footer-logo-img"></a>
+      </div>
+      <div class="footer-nav">
+        <h5>Навигация</h5>
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="projects.html">Проекты</a>
+        <a href="news.html">Новости</a>
+        <a href="events.html">События</a>
+      </div>
+      <div class="footer-contacts">
+        <h5>Контакты</h5>
+        <div class="contact-row"><img src="./img/pismo.svg" alt="Email" class="contact-icon"><span>info@ecofuture.ru</span></div>
+        <div class="contact-row" id="footer-phone"><img src="./img/phone.svg" alt="Phone" class="contact-icon"><span>+7 (495) 123-45-67</span></div>
+        <div class="contact-row"><img src="./img/metka.svg" alt="Location" class="contact-icon"><span>Москва, ул. Природная, 7</span></div>
+        <div class="social-icons footer-social-icons">
+          <a href="https://max.ru/u/f9LHodD0cOK4LyWooQpozscgpcL0C9tUBWwBxatlnCPRsqH0WyJi1V-WAEI" aria-label="Max"><img src="./img/max.svg" alt="Max" class="social-icon"></a>
+          <a href="https://vk.com/demichev5" target="_blank" aria-label="ВКонтакте"><img src="./img/vk.svg" alt="ВКонтакте" class="social-icon"></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="bottom-flex">
+        <p>© 2026 Экологическая организация «Природный вестник». Все права защищены.</p>
+        <div><a href="privacy.html">Политика конфиденциальности</a><span style="margin: 0 8px">|</span><a href="terms.html">Пользовательское соглашение</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Кнопка "Наверх" -->
+  <button id="backToTop" class="back-to-top" aria-label="Наверх">↑</button>
+</div>
+
+<!-- Модальное окно "Записаться" -->
+<div id="signupModal" class="modal-overlay">
+  <div class="modal-container">
+    <button class="modal-close" id="closeSignupModal">&times;</button>
+    <div class="modal-content">
+      <div class="modal-text" style="width:100%; padding: 36px 40px;">
+        <h2>Записаться волонтёром</h2>
+        <form id="signupForm">
+          <div style="margin-bottom: 20px;">
+            <label for="signup-name" style="display:block; margin-bottom:8px; font-weight:600;">Имя *</label>
+            <input type="text" id="signup-name" name="name" required style="width:100%; padding:12px; border:1px solid #e0ede0; border-radius:12px;">
+          </div>
+          <div style="margin-bottom: 20px;">
+            <label for="signup-email" style="display:block; margin-bottom:8px; font-weight:600;">Email *</label>
+            <input type="email" id="signup-email" name="email" required style="width:100%; padding:12px; border:1px solid #e0ede0; border-radius:12px;">
+          </div>
+          <div style="margin-bottom: 20px;">
+            <label for="signup-phone" style="display:block; margin-bottom:8px; font-weight:600;">Телефон *</label>
+            <input type="tel" id="signup-phone" name="phone" required style="width:100%; padding:12px; border:1px solid #e0ede0; border-radius:12px;">
+          </div>
+          <!-- Поле "Комментарий" удалено -->
+          <button type="submit" class="btn btn-primary btn-rounded" style="width:100%;">Отправить</button>
+          <div id="formMessage" style="margin-top: 16px; text-align: center; font-size: 0.9rem;"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="news.js"></script>
+
+</body>
+</html>

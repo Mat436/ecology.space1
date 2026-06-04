@@ -1,0 +1,207 @@
+/* about.css – стили для страницы "О нас" (без зелёных фонов) */
+
+.nav ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav li {
+  position: relative;
+}
+
+.nav li a {
+  position: relative;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s;
+  padding-bottom: 4px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.nav li a::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #8ae9b1;
+  transition: width 0.3s ease;
+}
+
+.nav li a:hover {
+  color: #8ae9b1;
+}
+
+.nav li a:hover::after {
+  width: 100%;
+}
+
+.nav li.active a {
+  color: #8ae9b1;
+}
+
+.nav li.active a::after {
+  width: 100%;
+}
+
+/* Секции */
+.about-section {
+  padding: 80px 0;
+  border-bottom: 1px solid #f0f4ec;
+}
+
+.about-section:last-of-type {
+  border-bottom: none;
+}
+
+/* Двухколоночная сетка – без reverse */
+.about-row {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.about-text-col {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-image-col {
+  flex: 0.8;
+  min-width: 260px;
+  text-align: center;
+}
+
+.about-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 24px;
+  box-shadow: 0 12px 24px -12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.about-image:hover {
+  transform: scale(1.02);
+  box-shadow: 0 18px 30px -12px rgba(0, 0, 0, 0.15);
+}
+
+/* Заголовки */
+.about-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #4e5c4c;
+  margin-bottom: 24px;
+  position: relative;
+  display: inline-block;
+}
+
+.about-title:after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: #8ae9b1;
+  border-radius: 4px;
+}
+
+/* Текст */
+.about-text {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #2c3e2c;
+  margin-bottom: 20px;
+}
+
+.about-text strong {
+  color: #2e7d32;
+  font-weight: 700;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .about-section {
+    padding: 60px 0;
+  }
+  .about-row {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .about-image-col {
+    flex: 1;
+    order: 2;
+  }
+  .about-text-col {
+    order: 1;
+  }
+  .about-title {
+    font-size: 1.8rem;
+  }
+}
+
+/* Стили модального окна (копия из events.css) */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+}
+.modal-container {
+  position: relative;
+  max-width: 1200px;
+  width: 92%;
+  background: white;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+  animation: modalFadeIn 0.3s ease;
+}
+@keyframes modalFadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  background: white;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 10;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+.modal-content {
+  display: flex;
+  flex-direction: row;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+.modal-text { flex: 1; padding: 36px 40px; overflow-y: auto; background: white; }
+.modal-text h2 { font-size: 2rem; font-weight: 800; color: #4e5c4c; margin-bottom: 24px; }
+@media (max-width: 800px) {
+  .modal-content { flex-direction: column; }
+  .modal-text { padding: 24px; }
+  .modal-text h2 { font-size: 1.6rem; }
+}

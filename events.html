@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Предстоящие экологические события и акции «Природного вестника». Присоединяйтесь к субботникам, посадкам деревьев и другим мероприятиям.">
+  <meta name="keywords" content="экологические события, субботники, посадка деревьев, экологические акции, мероприятия по экологии">
+  <title>События | Природный вестник</title>
+  <link rel="icon" type="image/png" href="./img/favicon (2) 1 (1).svg">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="events.css">
+</head>
+<body>
+<div class="wrapper">
+  <header class="header">
+    <div class="header-container">
+      <a href="index.html" class="logo">
+        <img src="./img/logo1.svg" alt="Природный вестник" class="logo-img">
+        <span class="logo-text"></span>
+      </a>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+          <li><a href="news.html">Новости</a></li>
+          <li class="active"><a href="events.html">События</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#" class="support-link">Записаться</a>
+        <div class="social-icons">
+          <a href="https://max.ru/u/f9LHodD0cOK4LyWooQpozscgpcL0C9tUBWwBxatlnCPRsqH0WyJi1V-WAEI" aria-label="Max" class="phone-link">
+            <img src="./img/max.svg" alt="Max" class="social-icon">
+          </a>
+          <a href="https://vk.com/demichev5" target="_blank" aria-label="ВКонтакте" class="vk-link">
+            <img src="./img/vk.svg" alt="ВКонтакте" class="social-icon">
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="events-main">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Предстоящие события</h2>
+        </div>
+
+        <!-- Событие 1: Субботник -->
+        <article class="event-article">
+          <div class="event-image">
+            <img src="./img/img19.png" alt="Субботник на берегу" class="event-img-real">
+          </div>
+          <div class="event-content">
+            <div class="event-category">Субботник</div>
+            <h2>Очистка берега Москвы-реки</h2>
+            <div class="event-meta">
+              <span class="event-location"> Парк Коломенское</span>
+              <span class="event-time"> 10:00 - 14:00</span>
+            </div>
+            <p>Приглашаем волонтёров для очистки 2 км береговой линии. Инвентарь предоставляется.</p>
+            <a href="#" class="btn-link open-event-modal" data-modal="event1">Подробнее →</a>
+          </div>
+        </article>
+
+        <!-- Событие 2: Посадка деревьев -->
+        <article class="event-article">
+          <div class="event-image">
+            <img src="./img/img20.png" alt="Посадка деревьев" class="event-img-real">
+          </div>
+          <div class="event-content">
+            <div class="event-category">Посадка деревьев</div>
+            <h2>Восстановление леса в Измайловском парке</h2>
+            <div class="event-meta">
+              <span class="event-location"> Измайловский парк</span>
+              <span class="event-time"> 11:00 - 15:00</span>
+            </div>
+            <p>Посадка 500 саженцев дуба и клёна. Опыт не требуется, научим на месте.</p>
+            <a href="#" class="btn-link open-event-modal" data-modal="event2">Подробнее →</a>
+          </div>
+        </article>
+
+        <!-- Событие 3: Экоурок -->
+        <article class="event-article">
+          <div class="event-image">
+            <img src="./img/img18.png" alt="Экоурок" class="event-img-real">
+          </div>
+          <div class="event-content">
+            <div class="event-category">Образование</div>
+            <h2>Экоурок для школьников</h2>
+            <div class="event-meta">
+              <span class="event-location"> Школа №1250</span>
+              <span class="event-time"> 09:00 - 13:00</span>
+            </div>
+            <p>Интерактивный мастер-класс по раздельному сбору отходов для детей 10-14 лет.</p>
+            <a href="#" class="btn-link open-event-modal" data-modal="event3">Подробнее →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Модальные окна для предстоящих событий (тоже img18.png) -->
+  <div id="eventModal1" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" data-modal="event1">&times;</button>
+      <div class="modal-content">
+        <img src="./img/img19.png" alt="Субботник на берегу" class="modal-image">
+        <div class="modal-text">
+          <h2>Очистка берега Москвы-реки</h2>
+          <p><strong>Дата:</strong> 10 июля 2026, 10:00 – 14:00</p>
+          <p><strong>Место:</strong> парк Коломенское, центральный вход.</p>
+          <p>Приглашаем всех желающих помочь в очистке 2 км береговой линии. Инвентарь (перчатки, мешки) предоставляется. Желательно иметь удобную одежду и закрытую обувь. После субботника – чай и общение.</p>
+          <p>Количество мест ограничено, регистрация обязательна. Для участия напишите нам на <strong>info@ecofuture.ru</strong> или зарегистрируйтесь через форму на сайте (будет доступна за неделю до события).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="eventModal2" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" data-modal="event2">&times;</button>
+      <div class="modal-content">
+        <img src="./img/img20.png" alt="Посадка деревьев" class="modal-image">
+        <div class="modal-text">
+          <h2>Восстановление леса в Измайловском парке</h2>
+          <p><strong>Дата:</strong> 15 июля 2026, 11:00 – 15:00</p>
+          <p><strong>Место:</strong> Измайловский парк, вход со стороны Главной аллеи.</p>
+          <p>Высадим 500 саженцев дуба и клёна. Опыт не требуется – всему научим на месте. Все инструменты и посадочный материал предоставляются. При себе желательно иметь воду и головной убор.</p>
+          <p>Акция пройдёт при поддержке лесничества. Будет организован инструктаж по правильной посадке.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="eventModal3" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" data-modal="event3">&times;</button>
+      <div class="modal-content">
+        <img src="./img/img18.png" alt="Экоурок" class="modal-image">
+        <div class="modal-text">
+          <h2>Экоурок для школьников</h2>
+          <p><strong>Дата:</strong> 20 июля 2026, 09:00 – 13:00</p>
+          <p><strong>Место:</strong> Школа №1250, актовый зал.</p>
+          <p>Интерактивный мастер-класс по раздельному сбору отходов для детей 10-14 лет. Участники узнают, как правильно сортировать мусор, что такое переработка и как уменьшить экологический след.</p>
+          <p>Урок включает игры, викторины и практическое задание. Все участники получат памятные подарки и сертификаты. Приглашаются классные коллективы и индивидуальные участники. Необходима предварительная запись.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html"><img src="./img/logo2.svg" alt="Природный вестник" class="footer-logo-img"></a>
+      </div>
+      <div class="footer-nav">
+        <h5>Навигация</h5>
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="projects.html">Проекты</a>
+        <a href="news.html">Новости</a>
+        <a href="events.html">События</a>
+      </div>
+      <div class="footer-contacts">
+        <h5>Контакты</h5>
+        <div class="contact-row"><img src="./img/pismo.svg" alt="Email" class="contact-icon"><span>info@ecofuture.ru</span></div>
+        <div class="contact-row" id="footer-phone"><img src="./img/phone.svg" alt="Phone" class="contact-icon"><span>+7 (495) 123-45-67</span></div>
+        <div class="contact-row"><img src="./img/metka.svg" alt="Location" class="contact-icon"><span>Москва, ул. Природная, 7</span></div>
+        <div class="social-icons footer-social-icons">
+          <a href="https://max.ru/u/f9LHodD0cOK4LyWooQpozscgpcL0C9tUBWwBxatlnCPRsqH0WyJi1V-WAEI" aria-label="Max"><img src="./img/max.svg" alt="Max" class="social-icon"></a>
+          <a href="https://vk.com/demichev5" target="_blank" aria-label="ВКонтакте"><img src="./img/vk.svg" alt="ВКонтакте" class="social-icon"></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="bottom-flex">
+        <p>© 2026 Экологическая организация «Природный вестник». Все права защищены.</p>
+        <div><a href="privacy.html">Политика конфиденциальности</a><span style="margin: 0 8px">|</span><a href="terms.html">Пользовательское соглашение</a></div>
+      </div>
+    </div>
+  </footer>
+  <button id="backToTop" class="back-to-top" aria-label="Наверх">↑</button>
+</div>
+<!-- Модальное окно "Записаться" -->
+<div id="signupModal" class="modal-overlay">
+  <div class="modal-container">
+    <button class="modal-close" id="closeSignupModal">&times;</button>
+    <div class="modal-content">
+      <div class="modal-text" style="width:100%; padding: 36px 40px;">
+        <h2>Записаться волонтёром</h2>
+        <form id="signupForm">
+          <div style="margin-bottom: 20px;">
+            <label for="signup-name" style="display:block; margin-bottom:8px; font-weight:600;">Имя *</label>
+            <input type="text" id="signup-name" name="name" required style="width:100%; padding:12px; border:1px solid #e0ede0; border-radius:12px;">
+          </div>
+          <div style="margin-bottom: 20px;">
+            <label for="signup-email" style="display:block; margin-bottom:8px; font-weight:600;">Email *</label>
+            <input type="email" id="signup-email" name="email" required style="width:100%; padding:12px; border:1px solid #e0ede0; border-radius:12px;">
+          </div>
+          <div style="margin-bottom: 20px;">
+            <label for="signup-phone" style="display:block; margin-bottom:8px; font-weight:600;">Телефон *</label>
+            <input type="tel" id="signup-phone" name="phone" required style="width:100%; padding:12px; border:1px solid #e0ede0; border-radius:12px;">
+          </div>
+          <!-- Поле "Комментарий" удалено -->
+          <button type="submit" class="btn btn-primary btn-rounded" style="width:100%;">Отправить</button>
+          <div id="formMessage" style="margin-top: 16px; text-align: center; font-size: 0.9rem;"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="events.js"></script>
+
+</body>
+</html>
